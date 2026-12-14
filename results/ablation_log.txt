@@ -1,0 +1,13 @@
+[ablation] yolo11n hysteresis/line done
+[ablation] yolo11m hysteresis/line done
+[ablation] yolo11n.pt conf=0.15: total=27 TP/FP/FN=27/0/1
+[ablation] yolo11n.pt conf=0.25: total=27 TP/FP/FN=27/0/1
+[ablation] yolo11n.pt conf=0.35: total=27 TP/FP/FN=27/0/1
+[ablation] yolo11n.pt conf=0.45: total=27 TP/FP/FN=27/0/1
+[ablation] yolo11n.pt conf=0.55: total=25 TP/FP/FN=25/0/3
+[ablation] yolo11m.pt conf=0.15: total=29 TP/FP/FN=28/1/0
+[ablation] yolo11m.pt conf=0.25: total=29 TP/FP/FN=28/1/0
+[ablation] yolo11m.pt conf=0.35: total=29 TP/FP/FN=28/1/0
+[ablation] yolo11m.pt conf=0.45: total=28 TP/FP/FN=28/0/0
+[ablation] yolo11m.pt conf=0.55: total=28 TP/FP/FN=28/0/0
+done in 147.8s

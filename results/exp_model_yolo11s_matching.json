@@ -1,0 +1,269 @@
+{
+  "tp": 27,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.9643,
+  "recall": 0.9643,
+  "f1": 0.9643,
+  "false_positives": [
+    {
+      "time_s": 8.938,
+      "x_norm": 0.671,
+      "direction": "pos_to_neg",
+      "class": "truck"
+    }
+  ],
+  "false_negatives": [
+    {
+      "time_s": 17.134,
+      "x_norm": 0.7,
+      "direction": "pos_to_neg",
+      "class": "truck"
+    }
+  ],
+  "matches": [
+    {
+      "gt_index": 5,
+      "pred_index": 11,
+      "dt_s": 0.003,
+      "dx": 0.0,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 17,
+      "pred_index": 10,
+      "dt_s": 0.002,
+      "dx": 0.0,
+      "direction": "neg_to_pos",
+      "cls_gt": "truck",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 16,
+      "pred_index": 6,
+      "dt_s": 0.001,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 2,
+      "pred_index": 4,
+      "dt_s": 0.005,
+      "dx": 0.0,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 4,
+      "pred_index": 9,
+      "dt_s": 0.009,
+      "dx": 0.0,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 23,
+      "pred_index": 21,
+      "dt_s": 0.007,
+      "dx": 0.0,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 0,
+      "pred_index": 0,
+      "dt_s": 0.003,
+      "dx": 0.0,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 6,
+      "pred_index": 13,
+      "dt_s": 0.001,
+      "dx": 0.001,
+      "direction": "pos_to_neg",
+      "cls_gt": "truck",
+      "cls_pred": "truck"
+    },
+    {
+      "gt_index": 13,
+      "pred_index": 1,
+      "dt_s": 0.002,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 7,
+      "pred_index": 15,
+      "dt_s": 0.001,
+      "dx": 0.001,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 27,
+      "pred_index": 27,
+      "dt_s": 0.004,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 9,
+      "pred_index": 20,
+      "dt_s": 0.004,
+      "dx": 0.001,
+      "direction": "pos_to_neg",
+      "cls_gt": "truck",
+      "cls_pred": "truck"
+    },
+    {
+      "gt_index": 18,
+      "pred_index": 12,
+      "dt_s": 0.004,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 24,
+      "pred_index": 22,
+      "dt_s": 0.008,
+      "dx": 0.0,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 12,
+      "pred_index": 26,
+      "dt_s": 0.009,
+      "dx": 0.0,
+      "direction": "pos_to_neg",
+      "cls_gt": "truck",
+      "cls_pred": "truck"
+    },
+    {
+      "gt_index": 3,
+      "pred_index": 7,
+      "dt_s": 0.009,
+      "dx": 0.001,
+      "direction": "pos_to_neg",
+      "cls_gt": "truck",
+      "cls_pred": "truck"
+    },
+    {
+      "gt_index": 1,
+      "pred_index": 2,
+      "dt_s": 0.01,
+      "dx": 0.001,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 20,
+      "pred_index": 16,
+      "dt_s": 0.006,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 21,
+      "pred_index": 17,
+      "dt_s": 0.005,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 14,
+      "pred_index": 3,
+      "dt_s": 0.006,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 25,
+      "pred_index": 23,
+      "dt_s": 0.009,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 8,
+      "pred_index": 19,
+      "dt_s": 0.002,
+      "dx": 0.001,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 15,
+      "pred_index": 5,
+      "dt_s": 0.009,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 26,
+      "pred_index": 24,
+      "dt_s": 0.01,
+      "dx": 0.001,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 19,
+      "pred_index": 14,
+      "dt_s": 0.008,
+      "dx": 0.002,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 10,
+      "pred_index": 25,
+      "dt_s": 0.005,
+      "dx": 0.004,
+      "direction": "pos_to_neg",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    },
+    {
+      "gt_index": 22,
+      "pred_index": 18,
+      "dt_s": 0.047,
+      "dx": 0.003,
+      "direction": "neg_to_pos",
+      "cls_gt": "car",
+      "cls_pred": "car"
+    }
+  ]
+}

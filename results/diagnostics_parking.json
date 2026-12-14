@@ -1,0 +1,28 @@
+{
+  "video": "parking_lot.mp4",
+  "model": "yolo11n.pt",
+  "counts": {
+    "pos_to_neg": 1,
+    "neg_to_pos": 0,
+    "total": 1
+  },
+  "num_events": 1,
+  "events_verified_all": true,
+  "events": [
+    {
+      "time_s": 45.884,
+      "frame": 552,
+      "track_id": 5,
+      "class": "car",
+      "direction": "pos_to_neg",
+      "x_norm": 0.271,
+      "signed_dist_before_px": 6.2,
+      "signed_dist_after_px": -14.1,
+      "backed_by_trajectory": true
+    }
+  ],
+  "suppressed_side_flips": [],
+  "missed_candidates": [],
+  "duplicate_candidates": [],
+  "num_tracks": 3
+}

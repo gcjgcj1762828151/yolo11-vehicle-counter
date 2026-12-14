@@ -1,0 +1,1248 @@
+{
+  "gt": {
+    "pos_to_neg": 13,
+    "neg_to_pos": 15,
+    "total": 28
+  },
+  "models": {
+    "yolo11n": {
+      "frame_total_detections": 2278,
+      "frame_mean_detections": 3.79,
+      "frame_max_detections": 11,
+      "unique_track_ids": 65,
+      "roi_id_dedup_band_8pct": 33,
+      "roi_id_dedup_band_3pct": 31,
+      "line_crossing_total": 27,
+      "line_crossing_up": 12,
+      "line_crossing_down": 15,
+      "line_match": {
+        "tp": 27,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9643,
+        "f1": 0.9818
+      },
+      "events": [
+        {
+          "frame": 29,
+          "time_s": 0.9156,
+          "track_id": 3,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6693,
+            0.62
+          ],
+          "speed_px_s": 330.34,
+          "track_hits": 20
+        },
+        {
+          "frame": 77,
+          "time_s": 2.5187,
+          "track_id": 1,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.318,
+            0.62
+          ],
+          "speed_px_s": 196.43,
+          "track_hits": 68
+        },
+        {
+          "frame": 94,
+          "time_s": 3.0757,
+          "track_id": 12,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5954,
+            0.62
+          ],
+          "speed_px_s": 355.14,
+          "track_hits": 18
+        },
+        {
+          "frame": 109,
+          "time_s": 3.5907,
+          "track_id": 9,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.293,
+            0.62
+          ],
+          "speed_px_s": 186.87,
+          "track_hits": 65
+        },
+        {
+          "frame": 144,
+          "time_s": 4.7586,
+          "track_id": 18,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6746,
+            0.62
+          ],
+          "speed_px_s": 384.99,
+          "track_hits": 19
+        },
+        {
+          "frame": 155,
+          "time_s": 5.1194,
+          "track_id": 8,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2918,
+            0.62
+          ],
+          "speed_px_s": 185.98,
+          "track_hits": 102
+        },
+        {
+          "frame": 185,
+          "time_s": 6.0997,
+          "track_id": 17,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3766,
+            0.62
+          ],
+          "speed_px_s": 170.2,
+          "track_hits": 58
+        },
+        {
+          "frame": 269,
+          "time_s": 8.9134,
+          "track_id": 33,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6717,
+            0.62
+          ],
+          "speed_px_s": 259.28,
+          "track_hits": 21
+        },
+        {
+          "frame": 270,
+          "time_s": 8.9525,
+          "track_id": 36,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5838,
+            0.62
+          ],
+          "speed_px_s": 249.64,
+          "track_hits": 23
+        },
+        {
+          "frame": 273,
+          "time_s": 9.0531,
+          "track_id": 23,
+          "class": "truck",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2932,
+            0.62
+          ],
+          "speed_px_s": 200.45,
+          "track_hits": 50
+        },
+        {
+          "frame": 281,
+          "time_s": 9.3226,
+          "track_id": 51,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5942,
+            0.62
+          ],
+          "speed_px_s": 273.67,
+          "track_hits": 20
+        },
+        {
+          "frame": 299,
+          "time_s": 9.9264,
+          "track_id": 55,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3836,
+            0.62
+          ],
+          "speed_px_s": 172.9,
+          "track_hits": 30
+        },
+        {
+          "frame": 306,
+          "time_s": 10.1556,
+          "track_id": 59,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6044,
+            0.62
+          ],
+          "speed_px_s": 337.28,
+          "track_hits": 24
+        },
+        {
+          "frame": 310,
+          "time_s": 10.2888,
+          "track_id": 46,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3048,
+            0.62
+          ],
+          "speed_px_s": 171.21,
+          "track_hits": 47
+        },
+        {
+          "frame": 327,
+          "time_s": 10.8421,
+          "track_id": 64,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.591,
+            0.62
+          ],
+          "speed_px_s": 253.88,
+          "track_hits": 22
+        },
+        {
+          "frame": 339,
+          "time_s": 11.226,
+          "track_id": 60,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2981,
+            0.62
+          ],
+          "speed_px_s": 170.3,
+          "track_hits": 57
+        },
+        {
+          "frame": 373,
+          "time_s": 12.3863,
+          "track_id": 56,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3046,
+            0.62
+          ],
+          "speed_px_s": 171.17,
+          "track_hits": 71
+        },
+        {
+          "frame": 377,
+          "time_s": 12.5269,
+          "track_id": 78,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3923,
+            0.62
+          ],
+          "speed_px_s": 150.76,
+          "track_hits": 44
+        },
+        {
+          "frame": 382,
+          "time_s": 12.6777,
+          "track_id": 91,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5937,
+            0.62
+          ],
+          "speed_px_s": 242.49,
+          "track_hits": 21
+        },
+        {
+          "frame": 400,
+          "time_s": 13.2665,
+          "track_id": 82,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.382,
+            0.62
+          ],
+          "speed_px_s": 158.56,
+          "track_hits": 46
+        },
+        {
+          "frame": 400,
+          "time_s": 13.2681,
+          "track_id": 90,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.7122,
+            0.62
+          ],
+          "speed_px_s": 311.42,
+          "track_hits": 41
+        },
+        {
+          "frame": 422,
+          "time_s": 13.9972,
+          "track_id": 94,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3808,
+            0.62
+          ],
+          "speed_px_s": 149.91,
+          "track_hits": 33
+        },
+        {
+          "frame": 461,
+          "time_s": 15.2858,
+          "track_id": 95,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3103,
+            0.62
+          ],
+          "speed_px_s": 160.99,
+          "track_hits": 66
+        },
+        {
+          "frame": 486,
+          "time_s": 16.148,
+          "track_id": 98,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.397,
+            0.62
+          ],
+          "speed_px_s": 159.93,
+          "track_hits": 54
+        },
+        {
+          "frame": 497,
+          "time_s": 16.5261,
+          "track_id": 103,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.592,
+            0.62
+          ],
+          "speed_px_s": 346.41,
+          "track_hits": 19
+        },
+        {
+          "frame": 543,
+          "time_s": 18.0542,
+          "track_id": 115,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5857,
+            0.62
+          ],
+          "speed_px_s": 322.88,
+          "track_hits": 20
+        },
+        {
+          "frame": 556,
+          "time_s": 18.4628,
+          "track_id": 109,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3202,
+            0.62
+          ],
+          "speed_px_s": 162.31,
+          "track_hits": 47
+        }
+      ]
+    },
+    "yolo11s": {
+      "frame_total_detections": 3126,
+      "frame_mean_detections": 5.2,
+      "frame_max_detections": 10,
+      "unique_track_ids": 63,
+      "roi_id_dedup_band_8pct": 34,
+      "roi_id_dedup_band_3pct": 31,
+      "line_crossing_total": 28,
+      "line_crossing_up": 13,
+      "line_crossing_down": 15,
+      "line_match": {
+        "tp": 27,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9643,
+        "recall": 0.9643,
+        "f1": 0.9643
+      },
+      "events": [
+        {
+          "frame": 29,
+          "time_s": 0.9195,
+          "track_id": 5,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6695,
+            0.62
+          ],
+          "speed_px_s": 330.71,
+          "track_hits": 20
+        },
+        {
+          "frame": 77,
+          "time_s": 2.5214,
+          "track_id": 1,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3174,
+            0.62
+          ],
+          "speed_px_s": 194.87,
+          "track_hits": 75
+        },
+        {
+          "frame": 93,
+          "time_s": 3.0662,
+          "track_id": 13,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5955,
+            0.62
+          ],
+          "speed_px_s": 386.48,
+          "track_hits": 18
+        },
+        {
+          "frame": 110,
+          "time_s": 3.597,
+          "track_id": 8,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2921,
+            0.62
+          ],
+          "speed_px_s": 192.2,
+          "track_hits": 78
+        },
+        {
+          "frame": 144,
+          "time_s": 4.7542,
+          "track_id": 18,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6753,
+            0.62
+          ],
+          "speed_px_s": 387.28,
+          "track_hits": 19
+        },
+        {
+          "frame": 155,
+          "time_s": 5.1102,
+          "track_id": 9,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2929,
+            0.62
+          ],
+          "speed_px_s": 188.36,
+          "track_hits": 113
+        },
+        {
+          "frame": 184,
+          "time_s": 6.0993,
+          "track_id": 11,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3775,
+            0.62
+          ],
+          "speed_px_s": 165.64,
+          "track_hits": 100
+        },
+        {
+          "frame": 271,
+          "time_s": 8.9043,
+          "track_id": 46,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6715,
+            0.62
+          ],
+          "speed_px_s": 216.44,
+          "track_hits": 14
+        },
+        {
+          "frame": 270,
+          "time_s": 8.9379,
+          "track_id": 43,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6713,
+            0.62
+          ],
+          "speed_px_s": 377.72,
+          "track_hits": 15
+        },
+        {
+          "frame": 270,
+          "time_s": 8.943,
+          "track_id": 42,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.584,
+            0.62
+          ],
+          "speed_px_s": 250.74,
+          "track_hits": 22
+        },
+        {
+          "frame": 274,
+          "time_s": 9.0507,
+          "track_id": 21,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2933,
+            0.62
+          ],
+          "speed_px_s": 190.85,
+          "track_hits": 107
+        },
+        {
+          "frame": 281,
+          "time_s": 9.3202,
+          "track_id": 47,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5938,
+            0.62
+          ],
+          "speed_px_s": 269.31,
+          "track_hits": 22
+        },
+        {
+          "frame": 299,
+          "time_s": 9.9302,
+          "track_id": 28,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3833,
+            0.62
+          ],
+          "speed_px_s": 171.33,
+          "track_hits": 79
+        },
+        {
+          "frame": 306,
+          "time_s": 10.1569,
+          "track_id": 64,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6033,
+            0.62
+          ],
+          "speed_px_s": 327.14,
+          "track_hits": 17
+        },
+        {
+          "frame": 311,
+          "time_s": 10.2966,
+          "track_id": 27,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3034,
+            0.62
+          ],
+          "speed_px_s": 175.55,
+          "track_hits": 83
+        },
+        {
+          "frame": 327,
+          "time_s": 10.8415,
+          "track_id": 66,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5902,
+            0.62
+          ],
+          "speed_px_s": 226.89,
+          "track_hits": 15
+        },
+        {
+          "frame": 339,
+          "time_s": 11.2321,
+          "track_id": 49,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2972,
+            0.62
+          ],
+          "speed_px_s": 172.66,
+          "track_hits": 71
+        },
+        {
+          "frame": 373,
+          "time_s": 12.3909,
+          "track_id": 51,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3041,
+            0.62
+          ],
+          "speed_px_s": 171.93,
+          "track_hits": 100
+        },
+        {
+          "frame": 379,
+          "time_s": 12.5744,
+          "track_id": 41,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3891,
+            0.62
+          ],
+          "speed_px_s": 146.97,
+          "track_hits": 109
+        },
+        {
+          "frame": 382,
+          "time_s": 12.6759,
+          "track_id": 86,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5926,
+            0.62
+          ],
+          "speed_px_s": 245.39,
+          "track_hits": 21
+        },
+        {
+          "frame": 400,
+          "time_s": 13.2639,
+          "track_id": 84,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.7127,
+            0.62
+          ],
+          "speed_px_s": 323.54,
+          "track_hits": 44
+        },
+        {
+          "frame": 400,
+          "time_s": 13.2736,
+          "track_id": 81,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3818,
+            0.62
+          ],
+          "speed_px_s": 159.48,
+          "track_hits": 61
+        },
+        {
+          "frame": 422,
+          "time_s": 14.0054,
+          "track_id": 92,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3806,
+            0.62
+          ],
+          "speed_px_s": 151.59,
+          "track_hits": 37
+        },
+        {
+          "frame": 461,
+          "time_s": 15.2951,
+          "track_id": 89,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3093,
+            0.62
+          ],
+          "speed_px_s": 163.36,
+          "track_hits": 74
+        },
+        {
+          "frame": 486,
+          "time_s": 16.1584,
+          "track_id": 96,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3961,
+            0.62
+          ],
+          "speed_px_s": 153.04,
+          "track_hits": 84
+        },
+        {
+          "frame": 497,
+          "time_s": 16.5208,
+          "track_id": 107,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5884,
+            0.62
+          ],
+          "speed_px_s": 332.29,
+          "track_hits": 21
+        },
+        {
+          "frame": 543,
+          "time_s": 18.0451,
+          "track_id": 118,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5856,
+            0.62
+          ],
+          "speed_px_s": 324.51,
+          "track_hits": 20
+        },
+        {
+          "frame": 556,
+          "time_s": 18.4671,
+          "track_id": 101,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3193,
+            0.62
+          ],
+          "speed_px_s": 165.33,
+          "track_hits": 85
+        }
+      ]
+    },
+    "yolo11m": {
+      "frame_total_detections": 3819,
+      "frame_mean_detections": 6.35,
+      "frame_max_detections": 12,
+      "unique_track_ids": 68,
+      "roi_id_dedup_band_8pct": 35,
+      "roi_id_dedup_band_3pct": 32,
+      "line_crossing_total": 29,
+      "line_crossing_up": 13,
+      "line_crossing_down": 16,
+      "line_match": {
+        "tp": 28,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9655,
+        "recall": 1.0,
+        "f1": 0.9825
+      },
+      "events": [
+        {
+          "frame": 29,
+          "time_s": 0.9228,
+          "track_id": 5,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.668,
+            0.62
+          ],
+          "speed_px_s": 329.25,
+          "track_hits": 21
+        },
+        {
+          "frame": 77,
+          "time_s": 2.5188,
+          "track_id": 1,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3181,
+            0.62
+          ],
+          "speed_px_s": 193.92,
+          "track_hits": 77
+        },
+        {
+          "frame": 93,
+          "time_s": 3.0675,
+          "track_id": 11,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5951,
+            0.62
+          ],
+          "speed_px_s": 371.08,
+          "track_hits": 21
+        },
+        {
+          "frame": 110,
+          "time_s": 3.6036,
+          "track_id": 8,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2911,
+            0.62
+          ],
+          "speed_px_s": 195.12,
+          "track_hits": 91
+        },
+        {
+          "frame": 144,
+          "time_s": 4.7623,
+          "track_id": 16,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6734,
+            0.62
+          ],
+          "speed_px_s": 388.39,
+          "track_hits": 19
+        },
+        {
+          "frame": 155,
+          "time_s": 5.1099,
+          "track_id": 9,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2927,
+            0.62
+          ],
+          "speed_px_s": 189.81,
+          "track_hits": 133
+        },
+        {
+          "frame": 184,
+          "time_s": 6.101,
+          "track_id": 10,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3773,
+            0.62
+          ],
+          "speed_px_s": 168.68,
+          "track_hits": 117
+        },
+        {
+          "frame": 270,
+          "time_s": 8.9463,
+          "track_id": 36,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5831,
+            0.62
+          ],
+          "speed_px_s": 250.99,
+          "track_hits": 23
+        },
+        {
+          "frame": 270,
+          "time_s": 8.9616,
+          "track_id": 38,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6684,
+            0.62
+          ],
+          "speed_px_s": 364.1,
+          "track_hits": 15
+        },
+        {
+          "frame": 273,
+          "time_s": 9.0527,
+          "track_id": 19,
+          "class": "truck",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2928,
+            0.62
+          ],
+          "speed_px_s": 188.96,
+          "track_hits": 115
+        },
+        {
+          "frame": 281,
+          "time_s": 9.3216,
+          "track_id": 44,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5934,
+            0.62
+          ],
+          "speed_px_s": 271.86,
+          "track_hits": 22
+        },
+        {
+          "frame": 299,
+          "time_s": 9.9141,
+          "track_id": 20,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3844,
+            0.62
+          ],
+          "speed_px_s": 169.7,
+          "track_hits": 126
+        },
+        {
+          "frame": 306,
+          "time_s": 10.1601,
+          "track_id": 57,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6031,
+            0.62
+          ],
+          "speed_px_s": 332.38,
+          "track_hits": 24
+        },
+        {
+          "frame": 311,
+          "time_s": 10.2932,
+          "track_id": 25,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3038,
+            0.62
+          ],
+          "speed_px_s": 177.27,
+          "track_hits": 104
+        },
+        {
+          "frame": 327,
+          "time_s": 10.8388,
+          "track_id": 65,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5895,
+            0.62
+          ],
+          "speed_px_s": 254.9,
+          "track_hits": 22
+        },
+        {
+          "frame": 339,
+          "time_s": 11.23,
+          "track_id": 28,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.2977,
+            0.62
+          ],
+          "speed_px_s": 171.52,
+          "track_hits": 101
+        },
+        {
+          "frame": 374,
+          "time_s": 12.3877,
+          "track_id": 47,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3046,
+            0.62
+          ],
+          "speed_px_s": 176.01,
+          "track_hits": 110
+        },
+        {
+          "frame": 379,
+          "time_s": 12.5744,
+          "track_id": 55,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3885,
+            0.62
+          ],
+          "speed_px_s": 147.19,
+          "track_hits": 94
+        },
+        {
+          "frame": 381,
+          "time_s": 12.6656,
+          "track_id": 83,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5928,
+            0.62
+          ],
+          "speed_px_s": 267.84,
+          "track_hits": 20
+        },
+        {
+          "frame": 400,
+          "time_s": 13.2616,
+          "track_id": 94,
+          "class": "truck",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3824,
+            0.62
+          ],
+          "speed_px_s": 207.84,
+          "track_hits": 5
+        },
+        {
+          "frame": 400,
+          "time_s": 13.265,
+          "track_id": 35,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.382,
+            0.62
+          ],
+          "speed_px_s": 157.63,
+          "track_hits": 111
+        },
+        {
+          "frame": 400,
+          "time_s": 13.2714,
+          "track_id": 80,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.7116,
+            0.62
+          ],
+          "speed_px_s": 313.76,
+          "track_hits": 46
+        },
+        {
+          "frame": 422,
+          "time_s": 14.0082,
+          "track_id": 89,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3802,
+            0.62
+          ],
+          "speed_px_s": 151.16,
+          "track_hits": 46
+        },
+        {
+          "frame": 461,
+          "time_s": 15.2915,
+          "track_id": 87,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3096,
+            0.62
+          ],
+          "speed_px_s": 163.36,
+          "track_hits": 90
+        },
+        {
+          "frame": 486,
+          "time_s": 16.1576,
+          "track_id": 84,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3948,
+            0.62
+          ],
+          "speed_px_s": 158.4,
+          "track_hits": 105
+        },
+        {
+          "frame": 497,
+          "time_s": 16.5207,
+          "track_id": 103,
+          "class": "car",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5878,
+            0.62
+          ],
+          "speed_px_s": 335.26,
+          "track_hits": 19
+        },
+        {
+          "frame": 515,
+          "time_s": 17.1347,
+          "track_id": 100,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.6966,
+            0.62
+          ],
+          "speed_px_s": 295.38,
+          "track_hits": 44
+        },
+        {
+          "frame": 543,
+          "time_s": 18.0502,
+          "track_id": 114,
+          "class": "truck",
+          "direction": "pos_to_neg",
+          "direction_label": "上行 (驶离)",
+          "point_norm": [
+            0.5848,
+            0.62
+          ],
+          "speed_px_s": 331.49,
+          "track_hits": 18
+        },
+        {
+          "frame": 556,
+          "time_s": 18.4758,
+          "track_id": 99,
+          "class": "car",
+          "direction": "neg_to_pos",
+          "direction_label": "下行 (驶来)",
+          "point_norm": [
+            0.3184,
+            0.62
+          ],
+          "speed_px_s": 162.35,
+          "track_hits": 101
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+[models] yolo11n: total=27 err=-1 TP/FP/FN=27/0/1 fps=64.71 gpu=65.5MB
+[models] yolo11s: total=28 err=+0 TP/FP/FN=27/1/1 fps=75.79 gpu=120.2MB
+[models] yolo11m: total=29 err=+1 TP/FP/FN=28/1/0 fps=69.77 gpu=236.2MB
+[methods] yolo11n: mean/frame=3.79, unique=65, band_ids=33, line=27 TP/FP/FN=27/0/1
+[methods] yolo11s: mean/frame=5.2, unique=63, band_ids=34, line=28 TP/FP/FN=27/1/1
+[methods] yolo11m: mean/frame=6.35, unique=68, band_ids=35, line=29 TP/FP/FN=28/1/0
+[ablation] yolo11n hysteresis/line done
+[ablation] yolo11m hysteresis/line done
+[ablation] yolo11n.pt conf=0.15: total=27 TP/FP/FN=27/0/1
+[ablation] yolo11n.pt conf=0.25: total=18 TP/FP/FN=18/0/10
+[ablation] yolo11n.pt conf=0.35: total=17 TP/FP/FN=17/0/11
+[ablation] yolo11n.pt conf=0.45: total=17 TP/FP/FN=17/0/11
+[ablation] yolo11n.pt conf=0.55: total=17 TP/FP/FN=17/0/11
+[ablation] yolo11m.pt conf=0.15: total=29 TP/FP/FN=28/1/0
+[ablation] yolo11m.pt conf=0.25: total=12 TP/FP/FN=12/0/16
+[ablation] yolo11m.pt conf=0.35: total=12 TP/FP/FN=12/0/16
+[ablation] yolo11m.pt conf=0.45: total=18 TP/FP/FN=18/0/10
+[ablation] yolo11m.pt conf=0.55: total=16 TP/FP/FN=16/0/12
+[tracker] yolo11n default_bytetrack: total=27 ids=72 TP/FP/FN=27/0/1
+[tracker] yolo11n custom_vehicle_bytetrack: total=27 ids=65 TP/FP/FN=27/0/1
+[tracker] yolo11s default_bytetrack: total=28 ids=77 TP/FP/FN=27/1/1
+[tracker] yolo11s custom_vehicle_bytetrack: total=28 ids=63 TP/FP/FN=27/1/1
+[tracker] yolo11m default_bytetrack: total=29 ids=77 TP/FP/FN=28/1/0
+[tracker] yolo11m custom_vehicle_bytetrack: total=29 ids=68 TP/FP/FN=28/1/0
+done in 254.6s

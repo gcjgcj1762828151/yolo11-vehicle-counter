@@ -1,0 +1,14 @@
+# Custom ByteTrack configuration tuned for road vehicles.
+# Based on ultralytics/cfg/trackers/bytetrack.yaml (Ultralytics AGPL-3.0).
+# Adjustments for traffic counting:
+#   * track_buffer 45 (1.5 s @ 30fps): vehicles stay alive longer behind
+#     trucks / under the gantry so ID switches and duplicate counts drop.
+#   * new_track_thresh 0.35: fewer spurious tracks from low-confidence blobs.
+#   * track_high_thresh 0.35: consistent with the default prediction conf.
+tracker_type: bytetrack
+track_high_thresh: 0.35
+track_low_thresh: 0.10
+new_track_thresh: 0.35
+track_buffer: 45
+match_thresh: 0.80
+fuse_score: True

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.idea/
+
+# Model weights (download via scripts/download_assets.py)
+models/*.pt
+models/*.onnx
+
+# Large media assets (download via scripts/download_assets.py)
+assets/*.mp4
+assets/preview/
+
+# Generated outputs
+outputs/ui/
+results/ui/
+*.tmp

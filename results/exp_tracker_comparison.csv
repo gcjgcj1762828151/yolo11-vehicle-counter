@@ -1,0 +1,7 @@
+﻿model,tracker,count_up,count_down,count_total,abs_err_total,unique_ids,tp,fp,fn,precision,recall,f1
+yolo11n,default_bytetrack,12,15,27,-1,72,27,0,1,1.0,0.9643,0.9818
+yolo11n,custom_vehicle_bytetrack,12,15,27,-1,65,27,0,1,1.0,0.9643,0.9818
+yolo11s,default_bytetrack,13,15,28,0,77,27,1,1,0.9643,0.9643,0.9643
+yolo11s,custom_vehicle_bytetrack,13,15,28,0,63,27,1,1,0.9643,0.9643,0.9643
+yolo11m,default_bytetrack,13,16,29,1,77,28,1,0,0.9655,1.0,0.9825
+yolo11m,custom_vehicle_bytetrack,13,16,29,1,68,28,1,0,0.9655,1.0,0.9825
