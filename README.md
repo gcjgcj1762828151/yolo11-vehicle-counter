@@ -2,6 +2,8 @@
 
 > 计算机视觉课程项目 —— 在开源目标检测项目 [Ultralytics YOLO](https://github.com/ultralytics/ultralytics)
 > 基础上完成的端到端功能扩展：**车辆检测 → ByteTrack 多目标跟踪 → 虚拟检测线越线计数 → 可视化 / 统计 / 交互界面**。
+>
+> **本仓库地址**：<https://github.com/gcjgcj1762828151/yolo11-vehicle-counter>
 
 ![系统架构](results/figures/fig_architecture.png)
 
